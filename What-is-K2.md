@@ -5,17 +5,17 @@ K2 is an open source cryptographic toolkit designed to make it easier and safer 
 # K2 goals:
 
 * A simple API that is easy to use AND easily reviewed
-** Clear indications of what and what is not safe to use on multiple threads
-** Clear indications of what cryptographic security properties are being provided
+    * Clear indications of what and what is not safe to use on multiple threads
+    * Clear indications of what cryptographic security properties are being provided
 * Symmetric and asymmetric encryption and authentication
 * Key rotation and versioning
-** Including upgrading the choice of algorithm, key size, etc.
+    * Including upgrading the choice of algorithm, key size, etc.
 * Safe default algorithms, padding, modes, key lengths, and hashes
-** Clear ways to upgrade as new standards are developed
-** Support for legacy, less safe, choices when _explicitly_ declared in the code
+    * Clear ways to upgrade as new standards are developed
+    * Support for legacy, less safe, choices when _explicitly_ declared in the code
 * Automated generation of initialization vectors and ciphertext signatures
 * Pluggable compatability with other key and message formats
-** Key and message binary backwards compatibility with [KeyCzar](http://www.keyczar.org/).
+    * Key and message binary backwards compatibility with [KeyCzar](http://www.keyczar.org/).
 * Pluggable logging, monitoring, auditing, and permission APIs.
 * Java, Python, and C++ implementations
 * International support for error/debugging messages
