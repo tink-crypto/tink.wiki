@@ -7,7 +7,7 @@ K2 is an open source cryptographic toolkit designed to make it easier and safer 
 * A simple API that is easy to use AND easily reviewed
     * Clear indications of what and what is not safe to use on multiple threads
     * Clear indications of what cryptographic security properties are being provided
-* Symmetric and asymmetric encryption and authentication
+* Symmetric and asymmetric encryption and authentication, and safe, simple, streaming encryption
 * Key rotation and versioning
     * Including upgrading the choice of algorithm, key size, etc.
 * Safe default algorithms, padding, modes, key lengths, and hashes
