@@ -26,4 +26,4 @@ Interested in getting involved? We encourage open source developers to contribut
 
 # Acknowledgement
 
-K2 is a direct descendant of [KeyCzar](http://www.keyczar.org/) - which we all love - and you should definitely use until K2 is ready. You can also read (why we thought)[TODO] we needed to build K2.
+K2 is a direct descendant of [KeyCzar](http://www.keyczar.org/) - which we all love - and you should definitely use until K2 is ready. You can also read (why we thought)[K2-Elevator-Pitch] we needed to build K2.
