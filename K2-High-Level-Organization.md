@@ -1,0 +1,1 @@
+![High level diagram of K2](images/K2 High Level Diagram.png)
