@@ -23,5 +23,5 @@ This project is currently a construction zone - nothing here is usable. Expect t
 
 ### Ideas and sketches
 
-* [CompoundKey and SecureDataBlog Design Doc](https://docs.google.com/document/d/1-jy1VQlJZoA35udMWkv7kkLIOUT1qFb6qurRLhNdYBs/edit?usp=sharing)
+* [CompoundKey and SecureDataBlob Design Doc](https://docs.google.com/document/d/1-jy1VQlJZoA35udMWkv7kkLIOUT1qFb6qurRLhNdYBs/edit?usp=sharing)
 * K2 Security Properties Design (coming soon)
