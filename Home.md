@@ -11,16 +11,17 @@ This project is currently a construction zone - nothing here is usable. Expect t
 
 * [High level design diagram](K2-High-Level-Organization)
 
-### Accepted Designs
+### Accepted designs
 
 * [K2 Design Doc](https://docs.google.com/document/d/1IL8jiFpn9GClVb96RqFHPUaP2SomzvGM7jhBQJO6ACE/edit?usp=sharing)
 * [K2 Key Storage Framework](https://docs.google.com/document/d/1HXzJACSbe7ZGy4gQlqL_hNd-ClNaZQV8YBDuizSbyVM/edit?usp=sharing)
 * [K2 Phase 2 Design Doc](https://docs.google.com/document/d/1JelH7jBsE-LhfAGyMLMs_Umj9ze9x-92R-Y1ysVKMls/edit?usp=sharing)
 
-### Draft Designs
+### Draft designs
 
 * [none]
 
 ### Ideas and sketches
 
 * [CompoundKey and SecureDataBlog Design Doc](https://docs.google.com/document/d/1-jy1VQlJZoA35udMWkv7kkLIOUT1qFb6qurRLhNdYBs/edit?usp=sharing)
+* K2 Security Properties Design (coming soon)
