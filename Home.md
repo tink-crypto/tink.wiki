@@ -15,6 +15,7 @@ This project is currently a construction zone - nothing here is usable. Expect t
 
 * [K2 Design Doc](https://docs.google.com/document/d/1IL8jiFpn9GClVb96RqFHPUaP2SomzvGM7jhBQJO6ACE/edit?usp=sharing)
 * [K2 Key Storage Framework](https://docs.google.com/document/d/1HXzJACSbe7ZGy4gQlqL_hNd-ClNaZQV8YBDuizSbyVM/edit?usp=sharing)
+* [Serializing/Deserializing Keys](https://docs.google.com/document/d/1wHL4eG6ENYM1vEpT35TLHlYkYWHkNgUhHMZsDbWJWxw/edit?usp=sharing)
 * [K2 Phase 2 Design Doc](https://docs.google.com/document/d/1JelH7jBsE-LhfAGyMLMs_Umj9ze9x-92R-Y1ysVKMls/edit?usp=sharing)
 
 ### Draft designs
